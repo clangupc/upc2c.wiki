@@ -1,14 +1,18 @@
 This project translates a program written in [UPC](http://upc-lang.org) (Unified Parallel C) program into the C language program.  It is built at the top of the [Clang UPC](https://github.com/Intrepid/clang-upc/wiki) and is fully compatible with the [Berkeley UPC](http://upc.lbl.gov) translator.
 
-= Getting Started with Clang UPC to C Translator
+Getting Started with Clang UPC to C Translator
+----------------------------------------------
 
-== Installing Clang UPC to C Translator
+Installing Clang UPC to C Translator
+------------------------------------
 
-=== Requirements
+Requirements
+------------
 
 Clang UPC to C translator (upc2c) requires Clang UPC.
 
-=== Build and Install
+Build and Install
+-----------------
 
 * Get sources for llvm-upc and clang-upc projects:
 
