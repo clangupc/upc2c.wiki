@@ -14,9 +14,9 @@ Clang UPC to C translator (upc2c) requires Clang UPC.
 
 1.  Get sources for llvm-upc and clang-upc projects:
 
-    ```mkdir [path/to/src]; cd [path/to/src]<br>
-    git clone git://github.com/Intrepid/llvm-upc.git llvm
-    cd llvm/tools; git clone git://github.com/Intrepid/clang-upc.git clang```
+    mkdir [path/to/src]; cd [path/to/src]@cr
+    git clone git://github.com/Intrepid/llvm-upc.git llvm@cr
+    cd llvm/tools; git clone git://github.com/Intrepid/clang-upc.git clang
 
 2.  Get sources for upc2c project:
 
