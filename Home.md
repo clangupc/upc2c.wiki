@@ -16,15 +16,15 @@ Build and Install
 
 * Get sources for llvm-upc and clang-upc projects:
 
-    mkdir [path/to/src]; cd [path/to/src]
-    git clone git://github.com/Intrepid/llvm-upc.git llvm
-    cd llvm/tools; git clone git://github.com/Intrepid/clang-upc.git clang
+    `mkdir [path/to/src]; cd [path/to/src]`
+    `git clone git://github.com/Intrepid/llvm-upc.git llvm`
+    `cd llvm/tools; git clone git://github.com/Intrepid/clang-upc.git clang`
 
 *  Get sources for upc2c project:
 
 *  Build the translator:
 
-    mkdir [path/to/build]; cd [path/to/build]; cmake path/to/llvm [options]`
+    `mkdir [path/to/build]; cd [path/to/build]; cmake path/to/llvm [options]`
 
-build` is a directory that holds the intermediate build products. The build directory needs to be outside the llvm tree, but other than that, it’s arbitrary.
+build is a directory that holds the intermediate build products. The build directory needs to be outside the llvm tree, but other than that, it’s arbitrary.
 
