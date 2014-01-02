@@ -33,5 +33,13 @@ Clang UPC to C translator (upc2c) requires Clang UPC.
 
     `build` is a directory that holds the intermediate build products. The build directory needs to be outside the llvm tree, but other than that, it’s arbitrary.
 
+Running UPC to C translator
+---------------------------
+Clang upc2c is invoked by the running the `upc2c` driver.
+
+    `upc2c -o out.c program.upc`
+
+By default, the output file name has an extension `trans.c`.
+
 
 
