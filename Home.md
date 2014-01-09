@@ -1,4 +1,4 @@
-This project translates a program written in [UPC](http://upc-lang.org) (Unified Parallel C) program into the C language program.  It is built at the top of the [Clang UPC](https://github.com/Intrepid/clang-upc/wiki) and is fully compatible with the [Berkeley UPC](http://upc.lbl.gov) translator.
+This project translates a program written in [UPC](http://upc-lang.org) (Unified Parallel C) program into the C language program.  It is built at the top of the [Clang UPC](https://github.com/Intrepid/clang-upc/wiki) and is compatible with the [Berkeley UPC](http://upc.lbl.gov) translator.
 
 Getting Started with Clang UPC to C Translator
 ----------------------------------------------
