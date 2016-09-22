@@ -1,1 +1,1 @@
-Please visit [intrepid.github.io](http://intrepid.github.io/clang-upc2c/) web page for more information on Clang UPC2C.
+Please visit [clangupc.github.io](http://clangupc.github.io/clang-upc2c/) web page for more information on Clang UPC2C.
